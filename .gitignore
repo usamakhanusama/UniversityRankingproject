@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/educational_attainment_supplementary_data.csv
+data/raw/education_expenditure_supplementary_data.csv

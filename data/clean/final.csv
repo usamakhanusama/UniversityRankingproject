@@ -1,0 +1,315 @@
+university_name,country,THE,ARWU,CWUR,region,avg,gap,n100
+California Institute of Technology,United States of America,1.0,7.0,12.0,North America,6.666666666666667,11.0,3
+Harvard University,United States of America,2.0,1.0,1.0,North America,1.3333333333333333,1.0,3
+University of Oxford,United Kingdom,3.0,10.0,5.0,Europe,6.0,7.0,3
+Stanford University,United States of America,4.0,2.0,2.0,North America,2.6666666666666665,2.0,3
+University of Cambridge,United Kingdom,5.0,5.0,4.0,Europe,4.666666666666667,1.0,3
+Massachusetts Institute of Technology,United States of America,6.0,3.0,3.0,North America,4.0,3.0,3
+Princeton University,United States of America,7.0,6.0,9.0,North America,7.333333333333333,3.0,3
+"University of California, Berkeley",United States of America,8.0,4.0,7.0,North America,6.333333333333333,4.0,3
+Imperial College London,United Kingdom,9.0,21.0,31.0,Europe,20.333333333333332,22.0,3
+Yale University,United States of America,9.0,11.0,11.0,North America,10.333333333333334,2.0,3
+University of Chicago,United States of America,11.0,9.0,8.0,North America,9.333333333333334,3.0,3
+"University of California, Los Angeles",United States of America,12.0,12.0,15.0,North America,13.0,3.0,3
+ETH Zurich – Swiss Federal Institute of Technology Zurich,Switzerland,13.0,19.0,19.0,Europe,17.0,6.0,3
+Columbia University,United States of America,14.0,8.0,6.0,North America,9.333333333333334,8.0,3
+Johns Hopkins University,United States of America,15.0,16.0,16.0,North America,15.666666666666666,1.0,3
+University of Pennsylvania,United States of America,16.0,17.0,14.0,North America,15.666666666666666,3.0,3
+Duke University,United States of America,17.0,28.0,26.0,North America,23.666666666666668,11.0,3
+Cornell University,United States of America,18.0,13.0,10.0,North America,13.666666666666666,8.0,3
+University of Toronto,Canada,19.0,23.0,29.0,North America,23.666666666666668,10.0,3
+Northwestern University,United States of America,20.0,25.0,21.0,North America,22.0,5.0,3
+University College London,United Kingdom,21.0,18.0,25.0,Europe,21.333333333333332,7.0,3
+University of Tokyo,Japan,22.0,20.0,13.0,Asia,18.333333333333332,9.0,3
+Carnegie Mellon University,United States of America,23.0,54.0,49.0,North America,42.0,31.0,3
+National University of Singapore,Singapore,24.0,90.0,53.0,Asia,55.666666666666664,66.0,3
+University of Washington,United States of America,25.0,15.0,28.0,North America,22.666666666666668,13.0,3
+Georgia Institute of Technology,United States of America,26.0,90.0,66.0,North America,60.666666666666664,64.0,3
+University of Texas at Austin,United States of America,27.0,33.0,27.0,North America,29.0,6.0,3
+LMU Munich,Germany,28.0,46.0,65.0,Europe,46.333333333333336,37.0,3
+University of Illinois at Urbana-Champaign,United States of America,28.0,27.0,30.0,North America,28.333333333333332,3.0,3
+University of Wisconsin-Madison,United States of America,28.0,22.0,24.0,North America,24.666666666666668,6.0,3
+University of British Columbia,Canada,31.0,36.0,50.0,North America,39.0,19.0,3
+University of Melbourne,Australia,32.0,40.0,78.0,Oceania,50.0,46.0,3
+London School of Economics and Political Science,United Kingdom,33.0,90.0,223.0,Europe,115.33333333333333,190.0,2
+École Polytechnique Fédérale de Lausanne,Switzerland,33.0,90.0,76.0,Europe,66.33333333333333,57.0,3
+University of Edinburgh,United Kingdom,35.0,41.0,43.0,Europe,39.666666666666664,8.0,3
+"University of California, Santa Barbara",United States of America,36.0,34.0,52.0,North America,40.666666666666664,18.0,3
+New York University,United States of America,37.0,25.0,18.0,North America,26.666666666666668,19.0,3
+McGill University,Canada,38.0,56.0,35.0,North America,43.0,21.0,3
+King’s College London,United Kingdom,39.0,49.0,79.0,Europe,55.666666666666664,40.0,3
+"University of California, San Diego",United States of America,40.0,14.0,20.0,North America,24.666666666666668,26.0,3
+Washington University in St Louis,United States of America,41.0,29.0,40.0,North America,36.666666666666664,12.0,3
+University of Hong Kong,Hong Kong,42.0,130.0,143.0,Asia,105.0,101.0,1
+Karolinska Institute,Sweden,43.0,42.0,59.0,Europe,48.0,17.0,3
+Australian National University,Australia,44.0,66.0,151.0,Oceania,87.0,107.0,2
+University of North Carolina at Chapel Hill,United States of America,45.0,35.0,33.0,North America,37.666666666666664,12.0,3
+Peking University,China,46.0,90.0,44.0,Asia,60.0,46.0,3
+Tsinghua University,China,47.0,90.0,64.0,Asia,67.0,43.0,3
+Seoul National University,South Korea,48.0,90.0,23.0,Asia,53.666666666666664,67.0,3
+Hong Kong University of Science and Technology,Hong Kong,49.0,169.0,243.0,Asia,153.66666666666666,194.0,1
+Korea Advanced Institute of Science and Technology (KAIST),South Korea,50.0,169.0,123.0,Asia,114.0,119.0,1
+University of Manchester,United Kingdom,50.0,37.0,55.0,Europe,47.333333333333336,18.0,3
+Brown University,United States of America,52.0,64.0,69.0,North America,61.666666666666664,17.0,3
+KU Leuven,Belgium,53.0,79.0,68.0,Europe,66.66666666666667,26.0,3
+"University of California, Davis",United States of America,53.0,51.0,41.0,North America,48.333333333333336,12.0,3
+Boston University,United States of America,55.0,62.0,54.0,North America,57.0,8.0,3
+Kyoto University,Japan,56.0,24.0,17.0,Asia,32.333333333333336,39.0,3
+University of Sydney,Australia,57.0,90.0,74.0,Oceania,73.66666666666667,33.0,3
+Nanyang Technological University,Singapore,58.0,130.0,116.0,Asia,101.33333333333333,72.0,1
+École Polytechnique,France,58.0,240.0,32.0,Europe,110.0,208.0,2
+Scuola Normale Superiore di Pisa,Italy,60.0,240.0,277.0,Europe,192.33333333333334,217.0,1
+Leiden University,Netherlands,61.0,71.0,92.0,Europe,74.66666666666667,31.0,3
+The University of Queensland,Australia,62.0,66.0,88.0,Oceania,72.0,26.0,3
+Pohang University of Science and Technology,South Korea,63.0,240.0,139.0,Asia,147.33333333333334,177.0,1
+University of Göttingen,Germany,64.0,90.0,149.0,Europe,101.0,85.0,2
+Rice University,United States of America,65.0,73.0,104.0,North America,80.66666666666667,39.0,2
+Delft University of Technology,Netherlands,66.0,169.0,205.0,Europe,146.66666666666666,139.0,1
+Erasmus University Rotterdam,Netherlands,67.0,130.0,71.0,Europe,89.33333333333333,63.0,2
+Wageningen University and Research Center,Netherlands,68.0,90.0,220.0,Europe,126.0,152.0,2
+University of Bristol,United Kingdom,69.0,58.0,106.0,Europe,77.66666666666667,48.0,2
+University of Basel,Switzerland,70.0,76.0,136.0,Europe,94.0,66.0,2
+University of Southern California,United States of America,70.0,43.0,39.0,North America,50.666666666666664,31.0,3
+University of Amsterdam,Netherlands,72.0,90.0,98.0,Europe,86.66666666666667,26.0,3
+Utrecht University,Netherlands,73.0,50.0,73.0,Europe,65.33333333333333,23.0,3
+Michigan State University,United States of America,74.0,88.0,102.0,North America,88.0,28.0,2
+Durham University,United Kingdom,75.0,169.0,210.0,Europe,151.33333333333334,135.0,1
+Monash University,Australia,75.0,90.0,124.0,Oceania,96.33333333333333,49.0,2
+University of Arizona,United States of America,77.0,79.0,56.0,North America,70.66666666666667,23.0,3
+University of Notre Dame,United States of America,77.0,169.0,63.0,North America,103.0,106.0,2
+Tufts University,United States of America,79.0,90.0,80.0,North America,83.0,11.0,3
+"University of California, Irvine",United States of America,79.0,44.0,75.0,North America,66.0,35.0,3
+Ghent University,Belgium,81.0,61.0,103.0,Europe,81.66666666666667,42.0,2
+Emory University,United States of America,82.0,90.0,70.0,North America,80.66666666666667,20.0,3
+McMaster University,Canada,83.0,85.0,127.0,North America,98.33333333333333,44.0,2
+University of Glasgow,United Kingdom,83.0,90.0,110.0,Europe,94.33333333333333,27.0,2
+Vanderbilt University,United States of America,85.0,47.0,57.0,North America,63.0,38.0,3
+University of Colorado Boulder,United States of America,86.0,30.0,42.0,North America,52.666666666666664,56.0,3
+Stockholm University,Sweden,87.0,66.0,141.0,Europe,98.0,75.0,2
+Technical University of Munich,Germany,87.0,45.0,86.0,Europe,72.66666666666667,42.0,3
+Uppsala University,Sweden,87.0,54.0,107.0,Europe,82.66666666666667,53.0,2
+Maastricht University,Netherlands,90.0,169.0,190.0,Europe,149.66666666666666,100.0,1
+Pierre and Marie Curie University,France,91.0,32.0,51.0,Europe,58.0,59.0,3
+University of Helsinki,Finland,91.0,59.0,95.0,Europe,81.66666666666667,36.0,3
+University of Warwick,United Kingdom,91.0,81.0,233.0,Europe,135.0,152.0,2
+University of Zurich,Switzerland,91.0,48.0,81.0,Europe,73.33333333333333,43.0,3
+Queen Mary University of London,United Kingdom,95.0,130.0,176.0,Europe,133.66666666666666,81.0,1
+University of Geneva,Switzerland,95.0,52.0,77.0,Europe,74.66666666666667,43.0,3
+"University of California, Santa Cruz",United States of America,97.0,82.0,130.0,North America,103.0,48.0,2
+University of New South Wales,Australia,97.0,90.0,112.0,Oceania,99.66666666666667,22.0,2
+University of St Andrews,United Kingdom,99.0,240.0,239.0,Europe,192.66666666666666,141.0,1
+University of Sussex,United Kingdom,99.0,130.0,204.0,Europe,144.33333333333334,105.0,1
+University of Montreal,Canada,101.0,90.0,128.0,North America,106.33333333333333,38.0,1
+University of Tübingen,Germany,101.0,130.0,132.0,Europe,121.0,31.0,0
+University of York,United Kingdom,101.0,169.0,246.0,Europe,172.0,145.0,0
+Case Western Reserve University,United States of America,104.0,90.0,90.0,North America,94.66666666666667,14.0,2
+University of Groningen,Netherlands,105.0,64.0,94.0,Europe,87.66666666666667,41.0,2
+Lund University,Sweden,106.0,90.0,101.0,Europe,99.0,16.0,1
+Paris-Sud University,France,107.0,37.0,46.0,Europe,63.333333333333336,70.0,2
+Technical University of Denmark,Denmark,108.0,90.0,147.0,Europe,115.0,57.0,1
+University of Rochester,United States of America,108.0,90.0,67.0,North America,88.33333333333333,41.0,2
+University of Sheffield,United Kingdom,108.0,90.0,146.0,Europe,114.66666666666667,56.0,1
+University of Alberta,Canada,111.0,90.0,91.0,North America,97.33333333333333,21.0,2
+University of Cape Town,South Africa,111.0,169.0,203.0,Other,161.0,92.0,0
+Boston College,United States of America,113.0,285.0,247.0,North America,215.0,172.0,0
+KTH Royal Institute of Technology,Sweden,113.0,169.0,109.0,Europe,130.33333333333334,60.0,0
+University of Florida,United States of America,113.0,72.0,48.0,North America,77.66666666666667,65.0,2
+Chinese University of Hong Kong,Hong Kong,116.0,130.0,185.0,Asia,143.66666666666666,69.0,0
+University of Virginia,United States of America,117.0,90.0,34.0,North America,80.33333333333333,83.0,2
+Lancaster University,United Kingdom,118.0,240.0,287.0,Europe,215.0,169.0,0
+University of Bern,Switzerland,119.0,130.0,168.0,Europe,139.0,49.0,0
+"University of Maryland, College Park",United States of America,119.0,39.0,60.0,North America,72.66666666666667,80.0,2
+University of Southampton,United Kingdom,119.0,90.0,125.0,Europe,111.33333333333333,35.0,1
+TU Dresden,Germany,122.0,169.0,177.0,Europe,156.0,55.0,0
+University of Lausanne,Switzerland,123.0,169.0,156.0,Europe,149.33333333333334,46.0,0
+VU University Amsterdam,Netherlands,123.0,87.0,111.0,Europe,107.0,36.0,1
+Trinity College Dublin,Republic of Ireland,125.0,130.0,155.0,Europe,136.66666666666666,30.0,0
+Radboud University Nijmegen,Netherlands,126.0,90.0,115.0,Europe,110.33333333333333,36.0,1
+Texas A&M University,United States of America,127.0,89.0,87.0,North America,101.0,40.0,2
+Tokyo Institute of Technology,Japan,127.0,130.0,93.0,Asia,116.66666666666667,37.0,1
+Eindhoven University of Technology,Netherlands,129.0,240.0,256.0,Europe,208.33333333333334,127.0,0
+"Rutgers, the State University of New Jersey",United States of America,129.0,56.0,38.0,North America,74.33333333333333,91.0,2
+University of Leeds,United Kingdom,131.0,90.0,137.0,Europe,119.33333333333333,47.0,1
+Brandeis University,United States of America,132.0,169.0,218.0,North America,173.0,86.0,0
+Sungkyunkwan University (SKKU),South Korea,133.0,169.0,178.0,Asia,160.0,45.0,0
+University of Birmingham,United Kingdom,133.0,90.0,129.0,Europe,117.33333333333333,43.0,1
+"University of California, Riverside",United States of America,135.0,90.0,181.0,North America,135.33333333333334,91.0,1
+Dartmouth College,United States of America,136.0,169.0,36.0,North America,113.66666666666667,133.0,1
+Aarhus University,Denmark,137.0,62.0,105.0,Europe,101.33333333333333,75.0,1
+University of Exeter,United Kingdom,138.0,130.0,249.0,Europe,172.33333333333334,119.0,0
+National Taiwan University,Taiwan,139.0,130.0,45.0,Asia,104.66666666666667,94.0,1
+RWTH Aachen University,Germany,140.0,169.0,193.0,Europe,167.33333333333334,53.0,0
+Osaka University,Japan,141.0,74.0,37.0,Asia,84.0,104.0,2
+University of Liverpool,United Kingdom,141.0,90.0,167.0,Europe,132.66666666666666,77.0,1
+University of Western Australia,Australia,141.0,76.0,183.0,Oceania,133.33333333333334,107.0,1
+University of Copenhagen,Denmark,144.0,31.0,62.0,Europe,79.0,113.0,2
+École Normale Supérieure de Lyon,France,144.0,169.0,296.0,Europe,203.0,152.0,0
+University of Utah,United States of America,146.0,82.0,58.0,North America,95.33333333333333,88.0,2
+University of Freiburg,Germany,147.0,90.0,131.0,Europe,122.66666666666667,57.0,1
+University of Adelaide,Australia,148.0,130.0,250.0,Oceania,176.0,120.0,0
+Karlsruhe Institute of Technology,Germany,149.0,169.0,180.0,Europe,166.0,31.0,0
+Pompeu Fabra University,Spain,149.0,169.0,269.0,Europe,195.66666666666666,120.0,0
+Tohoku University,Japan,149.0,90.0,61.0,Asia,100.0,88.0,2
+University of Miami,United States of America,152.0,130.0,118.0,North America,133.33333333333334,34.0,0
+University of Antwerp,Belgium,153.0,240.0,240.0,Europe,211.0,87.0,0
+University of Nottingham,United Kingdom,154.0,90.0,121.0,Europe,121.66666666666667,64.0,1
+Université Catholique de Louvain,Belgium,154.0,130.0,194.0,Europe,159.33333333333334,64.0,0
+Georgetown University,United States of America,156.0,240.0,97.0,North America,164.33333333333334,143.0,1
+University of Victoria,Canada,156.0,169.0,257.0,North America,194.0,101.0,0
+University of Auckland,New Zealand,158.0,169.0,214.0,Oceania,180.33333333333334,56.0,0
+University of Iowa,United States of America,158.0,130.0,122.0,North America,136.66666666666666,36.0,0
+Syracuse University,United States of America,160.0,285.0,293.0,North America,246.0,133.0,0
+Joseph Fourier University,France,161.0,130.0,158.0,Europe,149.66666666666666,31.0,0
+University of Aberdeen,United Kingdom,161.0,169.0,229.0,Europe,186.33333333333334,68.0,0
+Paris Diderot University – Paris 7,France,163.0,90.0,113.0,Europe,122.0,73.0,1
+University of Delaware,United States of America,163.0,130.0,225.0,North America,172.66666666666666,95.0,0
+Arizona State University,United States of America,165.0,82.0,82.0,North America,109.66666666666667,83.0,2
+University of Vienna,Austria,165.0,130.0,188.0,Europe,161.0,58.0,0
+Northeastern University,United States of America,167.0,169.0,219.0,North America,185.0,52.0,0
+University of Oslo,Norway,168.0,52.0,84.0,Europe,101.33333333333333,116.0,2
+Yeshiva University,United States of America,168.0,169.0,144.0,North America,160.33333333333334,25.0,0
+Stony Brook University,United States of America,170.0,169.0,119.0,North America,152.66666666666666,51.0,0
+Tel Aviv University,Israel,170.0,130.0,72.0,Asia,124.0,98.0,1
+University of Ottawa,Canada,170.0,169.0,163.0,North America,167.33333333333334,7.0,0
+City University of Hong Kong,Hong Kong,173.0,169.0,267.0,Asia,203.0,98.0,0
+Fudan University,China,174.0,130.0,164.0,Asia,156.0,44.0,0
+Iowa State University,United States of America,174.0,130.0,157.0,North America,153.66666666666666,44.0,0
+University of Bonn,Germany,176.0,86.0,134.0,Europe,132.0,90.0,1
+Lomonosov Moscow State University,Russian Federation,177.0,75.0,47.0,Other,99.66666666666667,130.0,2
+University of East Anglia,United Kingdom,178.0,169.0,251.0,Europe,199.33333333333334,82.0,0
+University of Leicester,United Kingdom,179.0,169.0,198.0,Europe,182.0,29.0,0
+George Washington University,United States of America,180.0,169.0,170.0,North America,173.0,11.0,0
+Cardiff University,United Kingdom,181.0,130.0,169.0,Europe,160.0,51.0,0
+Goethe University Frankfurt,Germany,181.0,90.0,148.0,Europe,139.66666666666666,91.0,1
+Hebrew University of Jerusalem,Israel,181.0,59.0,22.0,Asia,87.33333333333333,159.0,2
+Hong Kong Polytechnic University,Hong Kong,181.0,240.0,259.0,Asia,226.66666666666666,78.0,0
+Korea University,South Korea,181.0,169.0,99.0,Asia,149.66666666666666,82.0,1
+Newcastle University,United Kingdom,181.0,169.0,179.0,Europe,176.33333333333334,12.0,0
+Technion Israel Institute of Technology,Israel,181.0,66.0,117.0,Asia,121.33333333333333,115.0,1
+Ulm University,Germany,181.0,240.0,222.0,Europe,214.33333333333334,59.0,0
+University of Barcelona,Spain,181.0,130.0,100.0,Europe,137.0,81.0,1
+University of Bergen,Norway,181.0,169.0,227.0,Europe,192.33333333333334,58.0,0
+University of Dundee,United Kingdom,181.0,169.0,200.0,Europe,183.33333333333334,31.0,0
+University of Illinois at Chicago,United States of America,181.0,130.0,171.0,North America,160.66666666666666,51.0,0
+University of Innsbruck,Austria,181.0,169.0,255.0,Europe,201.66666666666666,86.0,0
+University of Reading,United Kingdom,181.0,240.0,212.0,Europe,211.0,59.0,0
+University of Science and Technology of China,China,181.0,130.0,197.0,Asia,169.33333333333334,67.0,0
+University of Strasbourg,France,181.0,76.0,153.0,Europe,136.66666666666666,105.0,1
+University of São Paulo,Brazil,181.0,90.0,114.0,Other,128.33333333333334,91.0,1
+University of Texas at Dallas,United States of America,181.0,240.0,120.0,North America,180.33333333333334,120.0,0
+University of Trieste,Italy,181.0,285.0,252.0,Europe,239.33333333333334,104.0,0
+University of Twente,Netherlands,181.0,240.0,282.0,Europe,234.33333333333334,101.0,0
+Université Libre de Bruxelles,Belgium,181.0,90.0,138.0,Europe,136.33333333333334,91.0,1
+Wake Forest University,United States of America,181.0,285.0,135.0,North America,200.33333333333334,150.0,0
+Yonsei University,South Korea,181.0,169.0,83.0,Asia,144.33333333333334,98.0,1
+Autonomous University of Barcelona,Spain,204.0,169.0,199.0,Europe,190.66666666666666,35.0,0
+Brunel University London,United Kingdom,204.0,285.0,297.0,Europe,262.0,93.0,0
+Carleton University,Canada,204.0,285.0,306.0,North America,265.0,102.0,0
+Dalhousie University,Canada,204.0,169.0,230.0,North America,201.0,61.0,0
+Laval University,Canada,204.0,169.0,192.0,North America,188.33333333333334,35.0,0
+Mines ParisTech,France,204.0,285.0,89.0,Europe,192.66666666666666,196.0,1
+Nagoya University,Japan,204.0,66.0,108.0,Asia,126.0,138.0,1
+Rensselaer Polytechnic Institute,United States of America,204.0,240.0,226.0,North America,223.33333333333334,36.0,0
+Simon Fraser University,Canada,204.0,169.0,264.0,North America,212.33333333333334,95.0,0
+State University of New York Albany,United States of America,204.0,240.0,274.0,North America,239.33333333333334,70.0,0
+Technical University of Berlin,Germany,204.0,240.0,254.0,Europe,232.66666666666666,50.0,0
+University College Dublin,Republic of Ireland,204.0,240.0,196.0,Europe,213.33333333333334,44.0,0
+University of Calgary,Canada,204.0,169.0,140.0,North America,171.0,64.0,0
+University of Gothenburg,Sweden,204.0,130.0,195.0,Europe,176.33333333333334,74.0,0
+University of Kiel,Germany,204.0,130.0,182.0,Europe,172.0,74.0,0
+University of Konstanz,Germany,204.0,285.0,299.0,Europe,262.6666666666667,95.0,0
+University of Milan-Bicocca,Italy,204.0,285.0,271.0,Europe,253.33333333333334,81.0,0
+University of Technology Sydney,Australia,204.0,240.0,314.0,Oceania,252.66666666666666,110.0,0
+Vienna University of Technology,Austria,204.0,285.0,288.0,Europe,259.0,84.0,0
+Aalto University,Finland,223.0,285.0,286.0,Europe,264.6666666666667,63.0,0
+Medical University of Vienna,Austria,223.0,169.0,213.0,Europe,201.66666666666666,54.0,0
+Nanjing University,China,223.0,169.0,201.0,Asia,197.66666666666666,54.0,0
+National Tsing Hua University,Taiwan,223.0,169.0,281.0,Asia,224.33333333333334,112.0,0
+Queen’s University,Canada,223.0,169.0,228.0,North America,206.66666666666666,59.0,0
+Queen’s University Belfast,United Kingdom,223.0,240.0,253.0,Europe,238.66666666666666,30.0,0
+Swedish University of Agricultural Sciences,Sweden,223.0,169.0,285.0,Europe,225.66666666666666,116.0,0
+Technical University of Darmstadt,Germany,223.0,285.0,268.0,Europe,258.6666666666667,62.0,0
+University of Bremen,Germany,223.0,285.0,302.0,Europe,270.0,79.0,0
+University of Hawai’i at Mānoa,United States of America,223.0,130.0,298.0,North America,217.0,168.0,0
+University of Münster,Germany,223.0,90.0,173.0,Europe,162.0,133.0,1
+University of Newcastle,Australia,223.0,240.0,300.0,Oceania,254.33333333333334,77.0,0
+University of Otago,New Zealand,223.0,169.0,262.0,Oceania,218.0,93.0,0
+University of Pavia,Italy,223.0,285.0,248.0,Europe,252.0,62.0,0
+University of South Florida,United States of America,223.0,169.0,160.0,North America,184.0,63.0,0
+University of the Witwatersrand,South Africa,223.0,169.0,126.0,Other,172.66666666666666,97.0,0
+University of Turin,Italy,223.0,130.0,186.0,Europe,179.66666666666666,93.0,0
+University of Waterloo,Canada,223.0,169.0,215.0,North America,202.33333333333334,54.0,0
+Chalmers University of Technology,Sweden,241.0,240.0,278.0,Europe,253.0,38.0,0
+Indian Institute of Science,India,241.0,240.0,290.0,Asia,257.0,50.0,0
+Montpellier University,France,241.0,169.0,189.0,Europe,199.66666666666666,72.0,0
+National Chiao Tung University,Taiwan,241.0,240.0,273.0,Asia,251.33333333333334,33.0,0
+Queensland University of Technology,Australia,241.0,285.0,308.0,Oceania,278.0,67.0,0
+Shanghai Jiao Tong University,China,241.0,90.0,152.0,Asia,161.0,151.0,1
+Stellenbosch University,South Africa,241.0,285.0,238.0,Other,254.66666666666666,47.0,0
+Tokyo Medical and Dental University (TMDU),Japan,241.0,285.0,276.0,Asia,267.3333333333333,44.0,0
+University College Cork,Republic of Ireland,241.0,285.0,289.0,Europe,271.6666666666667,48.0,0
+University of Bologna,Italy,241.0,169.0,175.0,Europe,195.0,72.0,0
+University of Cincinnati,United States of America,241.0,169.0,133.0,North America,181.0,108.0,0
+University of Erlangen-Nuremberg,Germany,241.0,169.0,172.0,Europe,194.0,72.0,0
+University of Georgia,United States of America,241.0,130.0,166.0,North America,179.0,111.0,0
+University of Milan,Italy,241.0,130.0,145.0,Europe,172.0,111.0,0
+University of Nebraska-Lincoln,United States of America,241.0,169.0,241.0,North America,217.0,72.0,0
+University of Wollongong,Australia,241.0,169.0,295.0,Oceania,235.0,126.0,0
+Virginia Polytechnic Institute and State University,United States of America,241.0,169.0,206.0,North America,205.33333333333334,72.0,0
+Autonomous University of Madrid,Spain,258.0,169.0,237.0,Europe,221.33333333333334,89.0,0
+Charles University in Prague,Czech Republic,258.0,169.0,216.0,Europe,214.33333333333334,89.0,0
+Deakin University,Australia,258.0,240.0,304.0,Oceania,267.3333333333333,64.0,0
+Drexel University,United States of America,258.0,240.0,208.0,North America,235.33333333333334,50.0,0
+Kansas State University,United States of America,258.0,285.0,258.0,North America,267.0,27.0,0
+Macquarie University,Australia,258.0,169.0,291.0,Oceania,239.33333333333334,122.0,0
+Oregon State University,United States of America,258.0,130.0,209.0,North America,199.0,128.0,0
+San Diego State University,United States of America,258.0,240.0,263.0,North America,253.66666666666666,23.0,0
+Sapienza University of Rome,Italy,258.0,130.0,96.0,Europe,161.33333333333334,162.0,1
+Sharif University of Technology,Iran,258.0,285.0,312.0,Asia,285.0,54.0,0
+State University of Campinas,Brazil,258.0,240.0,279.0,Other,259.0,39.0,0
+Sun Yat-sen University,China,258.0,130.0,221.0,Asia,203.0,128.0,0
+Tulane University,United States of America,258.0,240.0,217.0,North America,238.33333333333334,41.0,0
+University of Bath,United Kingdom,258.0,285.0,280.0,Europe,274.3333333333333,27.0,0
+University of Connecticut,United States of America,258.0,240.0,184.0,North America,227.33333333333334,74.0,0
+University of Duisburg-Essen,Germany,258.0,240.0,232.0,Europe,243.33333333333334,26.0,0
+University of Essex,United Kingdom,258.0,285.0,309.0,Europe,284.0,51.0,0
+University of Houston,United States of America,258.0,169.0,154.0,North America,193.66666666666666,104.0,0
+University of Jyväskylä,Finland,258.0,285.0,310.0,Europe,284.3333333333333,52.0,0
+University of Kansas,United States of America,258.0,169.0,165.0,North America,197.33333333333334,93.0,0
+University of Manitoba,Canada,258.0,240.0,187.0,North America,228.33333333333334,71.0,0
+University of Padua,Italy,258.0,130.0,142.0,Europe,176.66666666666666,128.0,0
+University of Pisa,Italy,258.0,130.0,235.0,Europe,207.66666666666666,128.0,0
+University of Southern Denmark,Denmark,258.0,169.0,261.0,Europe,229.33333333333334,92.0,0
+University of Stuttgart,Germany,258.0,169.0,242.0,Europe,223.0,89.0,0
+University of Tsukuba,Japan,258.0,169.0,211.0,Asia,212.66666666666666,89.0,0
+University of Valencia,Spain,258.0,240.0,234.0,Europe,244.0,24.0,0
+University of Warsaw,Poland,258.0,240.0,292.0,Europe,263.3333333333333,52.0,0
+Wayne State University,United States of America,258.0,240.0,159.0,North America,219.0,99.0,0
+Zhejiang University,China,258.0,90.0,161.0,Asia,169.66666666666666,168.0,1
+Aalborg University,Denmark,288.0,240.0,303.0,Europe,277.0,63.0,0
+Bayreuth University,Germany,288.0,285.0,301.0,Europe,291.3333333333333,16.0,0
+Bielefeld University,Germany,288.0,285.0,294.0,Europe,289.0,9.0,0
+Claude Bernard University Lyon 1,France,288.0,169.0,174.0,Europe,210.33333333333334,119.0,0
+Curtin University,Australia,288.0,169.0,307.0,Oceania,254.66666666666666,138.0,0
+Ewha Womans University,South Korea,288.0,285.0,275.0,Asia,282.6666666666667,13.0,0
+George Mason University,United States of America,288.0,130.0,283.0,North America,233.66666666666666,158.0,0
+Hanyang University,South Korea,288.0,240.0,162.0,Asia,230.0,126.0,0
+Hokkaido University,Japan,288.0,130.0,150.0,Asia,189.33333333333334,158.0,0
+Kyushu University,Japan,288.0,169.0,85.0,Asia,180.66666666666666,203.0,1
+Linköping University,Sweden,288.0,240.0,260.0,Europe,262.6666666666667,48.0,0
+National Cheng Kung University,Taiwan,288.0,240.0,191.0,Asia,239.66666666666666,97.0,0
+National Sun Yat-Sen University,Taiwan,288.0,285.0,313.0,Asia,295.3333333333333,28.0,0
+Ruhr University Bochum,Germany,288.0,240.0,236.0,Europe,254.66666666666666,52.0,0
+Swinburne University of Technology,Australia,288.0,240.0,311.0,Oceania,279.6666666666667,71.0,0
+Umeå University,Sweden,288.0,240.0,231.0,Europe,253.0,57.0,0
+University of Eastern Finland,Finland,288.0,285.0,265.0,Europe,279.3333333333333,23.0,0
+University of Ferrara,Italy,288.0,285.0,266.0,Europe,279.6666666666667,22.0,0
+University of Florence,Italy,288.0,169.0,202.0,Europe,219.66666666666666,119.0,0
+University of Graz,Austria,288.0,285.0,305.0,Europe,292.6666666666667,20.0,0
+University of Lisbon,Portugal,288.0,169.0,207.0,Europe,221.33333333333334,119.0,0
+University of Liège,Belgium,288.0,169.0,244.0,Europe,233.66666666666666,119.0,0
+University of Turku,Finland,288.0,240.0,272.0,Europe,266.6666666666667,48.0,0
+University of Vermont,United States of America,288.0,240.0,245.0,North America,257.6666666666667,48.0,0
+Vrije Universiteit Brussel,Belgium,288.0,169.0,224.0,Europe,227.0,119.0,0
+Washington State University,United States of America,288.0,240.0,270.0,North America,266.0,48.0,0
+Wuhan University,China,288.0,240.0,284.0,Asia,270.6666666666667,48.0,0

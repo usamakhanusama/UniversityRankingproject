@@ -1,0 +1,10 @@
+column,type,meaning
+university_name,str,Name in THE
+country,str,Country
+THE,float64,Re-rank in THE
+ARWU,float64,Re-rank in ARWU
+CWUR,float64,Re-rank in CWUR
+region,str,Region
+avg,float64,Mean of three ranks
+gap,float64,Max minus min rank
+n100,int64,Number of top-100 placements
